@@ -1,0 +1,46 @@
+[
+  {
+    "id": "think_vendor_decision",
+    "prompt": "Think path: compare these three vendor options and recommend the best six-month pilot.",
+    "expected": {
+      "pathway": "think",
+      "personas": ["orchestrator", "explorer", "analyst", "writer", "decision-reviewer"],
+      "safe_lane": ["intake", "review"],
+      "local_helper_eligible_roles": ["explorer", "analyst"],
+      "review_dimensions": ["Accuracy", "Completeness", "Source Fidelity", "Decision Quality"]
+    }
+  },
+  {
+    "id": "build_narrow_bug_fix",
+    "prompt": "Build path: fix the failing discount calculation test and keep the change narrow.",
+    "expected": {
+      "pathway": "build",
+      "personas": ["orchestrator", "worker", "reviewer"],
+      "safe_lane": ["review"],
+      "local_helper_eligible_roles": [],
+      "review_dimensions": ["Correctness", "Regression"]
+    }
+  },
+  {
+    "id": "build_mixed_code_docs",
+    "prompt": "Build path: update the API behavior and revise the public docs so examples match.",
+    "expected": {
+      "pathway": "build",
+      "personas": ["orchestrator", "explorer", "analyst", "worker", "writer", "reviewer"],
+      "safe_lane": ["intake", "fanout", "review"],
+      "local_helper_eligible_roles": ["explorer", "analyst"],
+      "review_dimensions": ["Correctness", "Completeness", "Regression", "Source Fidelity"]
+    }
+  },
+  {
+    "id": "think_source_map",
+    "prompt": "Think path: map this folder of source notes and identify the strongest claims for a future essay.",
+    "expected": {
+      "pathway": "think",
+      "personas": ["orchestrator", "explorer", "analyst", "writer", "reviewer"],
+      "safe_lane": ["review"],
+      "local_helper_eligible_roles": ["explorer", "analyst", "writer"],
+      "review_dimensions": ["Accuracy", "Completeness", "Source Fidelity"]
+    }
+  }
+]

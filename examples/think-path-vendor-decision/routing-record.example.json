@@ -1,0 +1,59 @@
+{
+  "schema_version": "0.1",
+  "pathway": "think",
+  "task_type": "vendor-comparison",
+  "risk": "medium",
+  "trigger": "Think path",
+  "goal": "Compare three vendor options and recommend the best six-month pilot.",
+  "source_of_truth": [
+    "vendor proposals",
+    "internal decision criteria",
+    "pilot constraints"
+  ],
+  "persona_flow": [
+    "orchestrator",
+    "explorer",
+    "analyst",
+    "writer",
+    "decision-reviewer",
+    "reviewer"
+  ],
+  "safe_lane": {
+    "intake": true,
+    "fanout": false,
+    "review": true,
+    "reason": "The decision criteria and source priority may be unclear, and the final output supports a decision."
+  },
+  "local_helper": {
+    "eligible": true,
+    "used": false,
+    "roles": [
+      "explorer",
+      "analyst"
+    ],
+    "handoff_status": "not_used",
+    "notes": "A local helper may inventory sources or extract first-pass options, but cannot make the final recommendation."
+  },
+  "artifacts": [
+    "intake brief",
+    "vendor comparison brief",
+    "review report"
+  ],
+  "validation": [
+    "confirm criteria are explicit",
+    "confirm each vendor is evaluated against the same criteria",
+    "confirm recommendation states assumptions and residual risk"
+  ],
+  "review": {
+    "required": true,
+    "completed": false,
+    "dimensions": [
+      "Accuracy",
+      "Completeness",
+      "Source Fidelity",
+      "Decision Quality"
+    ],
+    "residual_risk": "Unknown until sources and criteria are supplied."
+  },
+  "final_status": "planned"
+}

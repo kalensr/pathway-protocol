@@ -1,0 +1,32 @@
+{
+  "schema_version": "0.1",
+  "pathway": "think|build",
+  "task_type": "",
+  "risk": "low|medium|high",
+  "trigger": "",
+  "goal": "",
+  "source_of_truth": [],
+  "persona_flow": [],
+  "safe_lane": {
+    "intake": false,
+    "fanout": false,
+    "review": false,
+    "reason": ""
+  },
+  "local_helper": {
+    "eligible": false,
+    "used": false,
+    "roles": [],
+    "handoff_status": "not_used|accepted|revised|rejected",
+    "notes": ""
+  },
+  "artifacts": [],
+  "validation": [],
+  "review": {
+    "required": false,
+    "completed": false,
+    "dimensions": [],
+    "residual_risk": ""
+  },
+  "final_status": "planned|in_progress|complete|blocked"
+}

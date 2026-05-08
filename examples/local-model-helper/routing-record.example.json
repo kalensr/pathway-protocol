@@ -1,0 +1,55 @@
+{
+  "schema_version": "0.1",
+  "pathway": "think",
+  "task_type": "source-summary",
+  "risk": "medium",
+  "trigger": "Think path",
+  "goal": "Map source documents and identify the strongest claims for a future memo.",
+  "source_of_truth": [
+    "supplied source folder",
+    "user-provided claim criteria"
+  ],
+  "persona_flow": [
+    "orchestrator",
+    "explorer",
+    "analyst",
+    "writer",
+    "source-fidelity-reviewer"
+  ],
+  "safe_lane": {
+    "intake": false,
+    "fanout": false,
+    "review": true,
+    "reason": "The output may support future public writing, so source fidelity matters."
+  },
+  "local_helper": {
+    "eligible": true,
+    "used": true,
+    "roles": [
+      "explorer"
+    ],
+    "handoff_status": "revised",
+    "notes": "The local helper can create the first source map. The orchestrator must verify claims and preserve uncertainty."
+  },
+  "artifacts": [
+    "source map",
+    "claim inventory",
+    "source-fidelity review"
+  ],
+  "validation": [
+    "spot-check source map against supplied documents",
+    "confirm claims are linked to sources",
+    "confirm unsupported claims are removed or marked uncertain"
+  ],
+  "review": {
+    "required": true,
+    "completed": false,
+    "dimensions": [
+      "Accuracy",
+      "Completeness",
+      "Source Fidelity"
+    ],
+    "residual_risk": "Local-helper extraction may miss nuance; orchestrator review is required."
+  },
+  "final_status": "planned"
+}

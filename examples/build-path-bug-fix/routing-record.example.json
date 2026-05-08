@@ -1,0 +1,50 @@
+{
+  "schema_version": "0.1",
+  "pathway": "build",
+  "task_type": "bug-fix",
+  "risk": "low",
+  "trigger": "Build path",
+  "goal": "Fix the failing discount calculation test with the smallest safe patch.",
+  "source_of_truth": [
+    "failing test output",
+    "discount calculation code",
+    "existing behavior around checkout totals"
+  ],
+  "persona_flow": [
+    "orchestrator",
+    "worker",
+    "reviewer"
+  ],
+  "safe_lane": {
+    "intake": false,
+    "fanout": false,
+    "review": true,
+    "reason": "The task is narrow, but review is needed before handoff."
+  },
+  "local_helper": {
+    "eligible": false,
+    "used": false,
+    "roles": [],
+    "handoff_status": "not_used",
+    "notes": "The task is narrow enough that local-helper routing would add ceremony."
+  },
+  "artifacts": [
+    "code patch",
+    "test output",
+    "review report"
+  ],
+  "validation": [
+    "run the failing test",
+    "run adjacent discount or checkout tests if available"
+  ],
+  "review": {
+    "required": true,
+    "completed": false,
+    "dimensions": [
+      "Correctness",
+      "Regression"
+    ],
+    "residual_risk": "Unknown until the failing test and adjacent tests pass."
+  },
+  "final_status": "planned"
+}
