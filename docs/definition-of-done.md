@@ -33,3 +33,6 @@ The repo is public-release ready when:
 - the license decision is made
 - the README and Codex handoff agree on the quick-start path
 - examples can be followed without private context
+- `python3 evals/run-routing-evals.py` passes
+- `python3 evals/run-full-task-evals.py` passes
+- synthetic examples state what they do not prove

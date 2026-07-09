@@ -1,23 +1,31 @@
 # Evals
 
-This starter eval surface checks whether prompts route to the expected pathway, personas, Safe Lane gates, and local-helper eligibility.
+This eval surface checks whether public fixtures route to the expected pathway, orchestration mode, personas, Safe Lane gates, and local-helper eligibility. It also checks the synthetic proof records used by the examples.
 
 These evals are intentionally small and inspectable. They are meant to validate the protocol before any runtime is added.
 
 ## Files
 
 - `routing-cases.json`: representative prompts and expected routing fields.
+- `run-routing-evals.py`: standard-library deterministic routing-fixture runner.
+- `run-full-task-evals.py`: standard-library synthetic-record runner.
+- `schemas/`: public schemas used as readable field contracts.
+- `reports/`: committed reports generated from synthetic fixtures.
 - `expected-routing.md`: plain-language expectations.
 - `manual-scorecard.md`: manual scoring rubric before a runtime scorer exists.
 - `sample-routing-run.md`: example of a completed manual eval run.
 
 ## Suggested Eval Loop
 
-1. Run the routing cases through your orchestrator prompt or implementation.
-2. Compare output to expected fields.
-3. Score the output with [manual-scorecard.md](manual-scorecard.md).
-4. Adjust routing instructions.
-5. Rerun until results are reliably satisfactory.
+1. Run `python3 evals/run-routing-evals.py`.
+2. Run `python3 evals/run-full-task-evals.py`.
+3. Use [manual-scorecard.md](manual-scorecard.md) when evaluating a real adaptation of the protocol.
+4. Adjust routing instructions or fixtures with a documented reason.
+5. Rerun the deterministic checks.
+
+## Optional Model Adapter
+
+`run-model-adapter.py` accepts a command through `PATHWAY_MODEL_EVAL_COMMAND`. It is a convenience adapter for an adopter's own model experiment and is intentionally excluded from the required public validation path. The repository does not assume a model, service, account, or local installation.
 
 ## Pass Standard
 

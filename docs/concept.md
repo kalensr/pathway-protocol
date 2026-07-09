@@ -47,6 +47,8 @@ Lower-risk work can often be handled by a bounded helper:
 Pathway Protocol uses:
 
 - two triggers: `Think path` and `Build path`
+- three orchestration modes: `inline`, `standard`, and `full`
+- an artifact policy that keeps tiny work lightweight and durable work reviewable
 - one accountable orchestrator
 - reusable personas
 - conditional Safe Lane gates
@@ -54,6 +56,18 @@ Pathway Protocol uses:
 - run records and evals
 
 The goal is not agent sprawl. The goal is controlled delegation.
+
+## Orchestration Modes
+
+Choose the smallest mode that protects quality and makes the result reviewable.
+
+| Mode | Use when | Artifact policy |
+|---|---|---|
+| `inline` | The task is tiny, familiar, bounded, and low risk. | No durable record. |
+| `standard` | The task benefits from validation and a short closeout. | A concise receipt or final summary. |
+| `full` | The task is multi-step, multi-repo, release-facing, high risk, or needs durable handoff. | A routing record, validation evidence, and review result. |
+
+A resolver layer can suggest relevant skills, artifacts, tools, and review dimensions for substantive work. It is guidance for the orchestrator, not a separate runtime or final authority.
 
 ## Accountability
 

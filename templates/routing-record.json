@@ -3,10 +3,17 @@
   "pathway": "think|build",
   "task_type": "",
   "risk": "low|medium|high",
+  "orchestration_mode": "inline|standard|full",
+  "artifact_policy": "none|short-receipt|durable-artifacts",
   "trigger": "",
   "goal": "",
   "source_of_truth": [],
   "persona_flow": [],
+  "resolver": {
+    "consulted": false,
+    "guidance_used": [],
+    "routing_change_summary": ""
+  },
   "safe_lane": {
     "intake": false,
     "fanout": false,

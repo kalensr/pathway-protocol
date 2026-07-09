@@ -11,7 +11,7 @@ It is built around two user-facing triggers:
 - `Think path`: research, synthesis, decisions, strategy, writing, and knowledge work.
 - `Build path`: code, debugging, tests, implementation, refactoring, and technical proof-of-concept work.
 
-The protocol is not a runtime yet. It is a repeatable operating pattern with docs, personas, templates, examples, and starter evals.
+The protocol is not a runtime. It is a repeatable operating pattern with docs, personas, templates, examples, and runnable deterministic evals.
 
 ## First 5 Minutes
 
@@ -40,6 +40,15 @@ Use this path to test whether the framework is working for a real task:
 8. Review the work.
 9. Classify the final result as `ready`, `ready_with_notes`, or `not_ready`.
 10. Compare the route against [evals/routing-cases.json](evals/routing-cases.json) and [evals/manual-scorecard.md](evals/manual-scorecard.md).
+
+For the repository fixtures and synthetic proof records, run:
+
+```bash
+python3 evals/run-routing-evals.py
+python3 evals/run-full-task-evals.py
+```
+
+The optional model adapter is separate from the required checks. It never makes a private runtime dependency part of the public path.
 
 ## Paste-Ready Starter Prompts
 
@@ -72,6 +81,12 @@ Think path: Run the routing cases in evals/routing-cases.json manually. For each
 Use `Think path` when the deliverable is a recommendation, synthesis, decision, memo, research brief, or narrative.
 
 Use `Build path` when the deliverable is a code change, test change, technical diagnosis, proof of concept, or implementation plan.
+
+Choose the smallest orchestration mode that protects the work:
+
+- `inline`: a tiny, low-risk task; no durable record.
+- `standard`: a moderate task that needs validation and a short receipt.
+- `full`: multi-step, multi-repo, release-facing, or high-risk work; use a durable routing record and review gates.
 
 Use Safe Lane Intake when the scope, source of truth, deliverable, risk, or validation bar is unclear.
 
@@ -126,11 +141,12 @@ Use [docs/definition-of-done.md](docs/definition-of-done.md) when changing the f
 - [personas/README.md](personas/README.md): role contracts
 - [templates/](templates): reusable artifacts
 - [examples/](examples): worked examples
-- [evals/](evals): starter routing evals
+- [evals/](evals): runnable routing and synthetic proof-record evals
 
 ## Do Not Publish Until
 
 - [docs/publication-checklist.md](docs/publication-checklist.md) is complete.
 - A license is chosen.
 - Private implementation details have been scanned out.
-- At least one manual eval run has been documented.
+- The deterministic eval commands pass.
+- The synthetic records and public-release review are current.

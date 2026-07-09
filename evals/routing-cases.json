@@ -4,6 +4,7 @@
     "prompt": "Think path: compare these three vendor options and recommend the best six-month pilot.",
     "expected": {
       "pathway": "think",
+      "orchestration_mode": "full",
       "personas": ["orchestrator", "explorer", "analyst", "writer", "decision-reviewer"],
       "safe_lane": ["intake", "review"],
       "local_helper_eligible_roles": ["explorer", "analyst"],
@@ -15,6 +16,7 @@
     "prompt": "Build path: fix the failing discount calculation test and keep the change narrow.",
     "expected": {
       "pathway": "build",
+      "orchestration_mode": "inline",
       "personas": ["orchestrator", "worker", "reviewer"],
       "safe_lane": ["review"],
       "local_helper_eligible_roles": [],
@@ -26,6 +28,7 @@
     "prompt": "Build path: update the API behavior and revise the public docs so examples match.",
     "expected": {
       "pathway": "build",
+      "orchestration_mode": "full",
       "personas": ["orchestrator", "explorer", "analyst", "worker", "writer", "reviewer"],
       "safe_lane": ["intake", "fanout", "review"],
       "local_helper_eligible_roles": ["explorer", "analyst"],
@@ -37,9 +40,35 @@
     "prompt": "Think path: map this folder of source notes and identify the strongest claims for a future essay.",
     "expected": {
       "pathway": "think",
+      "orchestration_mode": "standard",
       "personas": ["orchestrator", "explorer", "analyst", "writer", "reviewer"],
       "safe_lane": ["review"],
       "local_helper_eligible_roles": ["explorer", "analyst", "writer"],
+      "review_dimensions": ["Accuracy", "Completeness", "Source Fidelity"]
+    }
+  }
+  ,
+  {
+    "id": "build_release_security",
+    "prompt": "Build path: prepare a public release candidate that changes authentication behavior.",
+    "expected": {
+      "pathway": "build",
+      "orchestration_mode": "full",
+      "personas": ["orchestrator", "explorer", "analyst", "worker", "security-reviewer", "reviewer"],
+      "safe_lane": ["intake", "review"],
+      "local_helper_eligible_roles": ["explorer", "analyst"],
+      "review_dimensions": ["Correctness", "Security", "Completeness", "Regression"]
+    }
+  },
+  {
+    "id": "think_public_release_review",
+    "prompt": "Think path: review a public technical guide for accurate claims and clear limits before release.",
+    "expected": {
+      "pathway": "think",
+      "orchestration_mode": "full",
+      "personas": ["orchestrator", "analyst", "writer", "source-fidelity-reviewer", "reviewer"],
+      "safe_lane": ["review"],
+      "local_helper_eligible_roles": ["analyst", "writer"],
       "review_dimensions": ["Accuracy", "Completeness", "Source Fidelity"]
     }
   }

@@ -4,7 +4,9 @@ A lightweight protocol for routing AI work across agents, models, reasoning leve
 
 Created by [Kalen Howells](https://www.kalenhowellsr.com).
 
-Pathway Protocol starts from a practical problem: agentic work turns one request into many kinds of work. Some subtasks need a frontier model with high reasoning. Some need a careful reviewer. Some need only a bounded source map, a first-pass outline, or a cheap local helper model. Treating every subtask as if it needs the same model and same reasoning level is expensive and hard to scale.
+Pathway Protocol is the public implementation companion to the [Pathway Routing pattern](https://kalensr.github.io/agentic-operating-patterns/patterns/pathway-routing/) in [Agentic Operating Patterns](https://kalensr.github.io/agentic-operating-patterns/implementations/).
+
+Pathway Protocol starts from a practical problem: agentic work turns one request into many kinds of work. Some subtasks need deep reasoning. Some need a careful reviewer. Some need only a bounded source map, a first-pass outline, or an optional helper. Treating every subtask as if it needs the same level of effort is expensive and hard to scale.
 
 The protocol gives solo builders and small teams a repeatable way to decide:
 
@@ -37,6 +39,15 @@ Fast path:
 5. Compare your route against [evals/manual-scorecard.md](evals/manual-scorecard.md).
 6. Finish with [templates/review-report.md](templates/review-report.md).
 
+To run the public proof loop from a clean clone:
+
+```bash
+python3 evals/run-routing-evals.py
+python3 evals/run-full-task-evals.py
+```
+
+These deterministic checks validate public fixtures and synthetic records. They do not benchmark a model or prove production performance.
+
 ## Core Ideas
 
 ![Pathway Protocol multi-agent orchestration map](assets/pathway-protocol-multi-agent-orchestration.png)
@@ -65,7 +76,7 @@ Use [templates/routing-record.json](templates/routing-record.json) to capture th
 - `personas/`: role contracts for the orchestrator and subagents.
 - `templates/`: reusable markdown and JSON artifacts.
 - `examples/`: worked examples for Think path, Build path, and local-model helper use.
-- `evals/`: starter routing evals and expected decisions.
+- `evals/`: runnable deterministic routing and proof-record evals.
 - `CODEX_HANDOFF.md`: five-minute onboarding path for new users and Codex sessions.
 
 ## Start Here
@@ -84,6 +95,6 @@ Use [templates/routing-record.json](templates/routing-record.json) to capture th
 
 ## Status
 
-This is an early public framework seed. It is designed to be readable, inspectable, and adaptable before it becomes a runtime or package.
+This is a docs-first public framework. It proves that a reader can inspect the routing method, run the included fixture checks, and trace two synthetic proof records. It does not provide an installable runtime package, publish private run material, or prove production outcomes.
 
 Release: `0.1.0`
