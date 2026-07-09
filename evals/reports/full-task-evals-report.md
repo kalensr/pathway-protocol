@@ -4,4 +4,4 @@ Result: PASS
 
 Records checked: 2
 
-Each required public record is explicitly synthetic and structurally complete.
+Each required public record is synthetic and includes the required route, validation, review, status, and limitation fields.
