@@ -13,16 +13,16 @@ Ready for publication approval as a docs-first Pathway Protocol release candidat
 - deterministic routing fixtures
 - synthetic Build and Think proof records
 - public-safety boundaries and source reconciliation
-- AOP implementation links staged on a separate branch
 
 ## Validation
 
-- JSON validation: passed for templates, schemas, routing fixtures, and synthetic records.
+- Public-artifact check: passed for JSON, local Markdown links, and common private markers.
 - Deterministic routing eval: passed for six cases.
 - Synthetic proof-record eval: passed for Build and Think records.
 - Clean-clone eval run: passed without private runtime dependencies.
 - Public scrub scan: passed first-pass scan.
 - Diff hygiene: passed.
+- Evidence receipt: [evals/reports/release-validation-2026-07-09.md](evals/reports/release-validation-2026-07-09.md).
 
 ## Findings Resolved
 

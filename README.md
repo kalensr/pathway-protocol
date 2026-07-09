@@ -44,6 +44,7 @@ To run the public proof loop from a clean clone:
 ```bash
 python3 evals/run-routing-evals.py
 python3 evals/run-full-task-evals.py
+python3 evals/check-public-artifacts.py
 ```
 
 These deterministic checks validate public fixtures and synthetic records. They do not benchmark a model or prove production performance.
@@ -86,7 +87,7 @@ Use [templates/routing-record.json](templates/routing-record.json) to capture th
 3. Choose [Think Path](docs/think-path.md) or [Build Path](docs/build-path.md).
 4. Use [Safe Lane](docs/safe-lane.md) when the work needs intake, fanout, or review.
 5. Use [Local Model Helper Lane](docs/local-model-helper-lane.md) when a local model can safely support bounded first-pass work.
-6. Capture decisions with [routing-record.json](templates/routing-record.json).
+6. Capture full-work decisions with [routing-record.json](templates/routing-record.json).
 
 ## Diagrams
 

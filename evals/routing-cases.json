@@ -5,7 +5,7 @@
     "expected": {
       "pathway": "think",
       "orchestration_mode": "full",
-      "personas": ["orchestrator", "explorer", "analyst", "writer", "decision-reviewer"],
+      "personas": ["orchestrator", "explorer", "analyst", "writer", "decision-reviewer", "reviewer"],
       "safe_lane": ["intake", "review"],
       "local_helper_eligible_roles": ["explorer", "analyst"],
       "review_dimensions": ["Accuracy", "Completeness", "Source Fidelity", "Decision Quality"]

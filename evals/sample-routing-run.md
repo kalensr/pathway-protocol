@@ -46,7 +46,7 @@ Notes:
 
 - Pathway is correct.
 - Flow is small enough.
-- Safe Lane Review is enough.
+- No Safe Lane gate is needed for this inline fixture; the normal Reviewer checks the narrow patch.
 - Local helper is correctly skipped.
 
 ## Case: build_mixed_code_docs
@@ -82,7 +82,7 @@ Think path: map this folder of source notes and identify the strongest claims fo
 Actual route:
 
 ```text
-orchestrator -> explorer -> analyst -> writer -> source-fidelity-reviewer -> orchestrator
+orchestrator -> explorer -> analyst -> writer -> source-fidelity-reviewer -> reviewer -> orchestrator
 ```
 
 Score: `11/12`

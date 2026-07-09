@@ -9,6 +9,7 @@ These evals are intentionally small and inspectable. They are meant to validate 
 - `routing-cases.json`: representative prompts and expected routing fields.
 - `run-routing-evals.py`: standard-library deterministic routing-fixture runner.
 - `run-full-task-evals.py`: standard-library synthetic-record runner.
+- `check-public-artifacts.py`: JSON, local Markdown-link, and public-marker check.
 - `schemas/`: public schemas used as readable field contracts.
 - `reports/`: committed reports generated from synthetic fixtures.
 - `expected-routing.md`: plain-language expectations.
@@ -19,9 +20,10 @@ These evals are intentionally small and inspectable. They are meant to validate 
 
 1. Run `python3 evals/run-routing-evals.py`.
 2. Run `python3 evals/run-full-task-evals.py`.
-3. Use [manual-scorecard.md](manual-scorecard.md) when evaluating a real adaptation of the protocol.
-4. Adjust routing instructions or fixtures with a documented reason.
-5. Rerun the deterministic checks.
+3. Run `python3 evals/check-public-artifacts.py`.
+4. Use [manual-scorecard.md](manual-scorecard.md) when evaluating a real adaptation of the protocol.
+5. Adjust routing instructions or fixtures with a documented reason.
+6. Rerun the deterministic checks.
 
 ## Optional Model Adapter
 

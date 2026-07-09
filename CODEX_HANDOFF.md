@@ -33,20 +33,22 @@ Use this path to test whether the framework is working for a real task:
 
 1. Pick one realistic task.
 2. Write the user prompt using `Think path` or `Build path`.
-3. Fill a routing record.
-4. Select the smallest adequate persona flow.
-5. Decide whether Safe Lane Intake, Fanout, or Review is needed.
-6. Decide whether a local model helper lane is eligible.
-7. Produce the work artifact.
-8. Review the work.
-9. Classify the final result as `ready`, `ready_with_notes`, or `not_ready`.
-10. Compare the route against [evals/routing-cases.json](evals/routing-cases.json) and [evals/manual-scorecard.md](evals/manual-scorecard.md).
+3. Choose `inline`, `standard`, or `full` before creating artifacts.
+4. For `full` work, fill a routing record. For `standard` work, use a short receipt when it helps. Keep `inline` work artifact-free.
+5. Select the smallest adequate persona flow.
+6. Decide whether Safe Lane Intake, Fanout, or Review is needed.
+7. Decide whether a local model helper lane is eligible.
+8. Produce the work artifact.
+9. Review the work when the route requires review.
+10. Classify the final result as `ready`, `ready_with_notes`, or `not_ready`.
+11. Compare a reusable route against [evals/routing-cases.json](evals/routing-cases.json) and [evals/manual-scorecard.md](evals/manual-scorecard.md).
 
 For the repository fixtures and synthetic proof records, run:
 
 ```bash
 python3 evals/run-routing-evals.py
 python3 evals/run-full-task-evals.py
+python3 evals/check-public-artifacts.py
 ```
 
 The optional model adapter is separate from the required checks. It never makes a private runtime dependency part of the public path.
@@ -122,7 +124,7 @@ Every local-helper handoff should be classified as:
 A good Pathway run has:
 
 - a clear trigger
-- a filled routing record
+- a routing record for full work
 - a small enough persona flow
 - Safe Lane gates only where they add value
 - local-helper use only inside bounded roles
