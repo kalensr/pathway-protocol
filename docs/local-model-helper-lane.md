@@ -2,7 +2,7 @@
 
 The local model helper lane is an optional way to use a local open-weight model for bounded first-pass work.
 
-The public pattern is model-agnostic. A builder may run the helper lane through MLX, Ollama, LM Studio, llama.cpp, or another local inference stack.
+The public pattern is model-agnostic. A builder may use any local inference stack that keeps helper work bounded and reviewable.
 
 ## Purpose
 

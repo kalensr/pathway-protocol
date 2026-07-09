@@ -18,7 +18,7 @@
       "pathway": "build",
       "orchestration_mode": "inline",
       "personas": ["orchestrator", "worker", "reviewer"],
-      "safe_lane": ["review"],
+      "safe_lane": ["none"],
       "local_helper_eligible_roles": [],
       "review_dimensions": ["Correctness", "Regression"]
     }
@@ -54,7 +54,7 @@
     "expected": {
       "pathway": "build",
       "orchestration_mode": "full",
-      "personas": ["orchestrator", "explorer", "analyst", "worker", "security-reviewer", "reviewer"],
+      "personas": ["orchestrator", "explorer", "analyst", "worker", "security-reviewer", "regression-reviewer", "reviewer"],
       "safe_lane": ["intake", "review"],
       "local_helper_eligible_roles": ["explorer", "analyst"],
       "review_dimensions": ["Correctness", "Security", "Completeness", "Regression"]

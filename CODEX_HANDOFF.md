@@ -21,10 +21,11 @@ The protocol is not a runtime. It is a repeatable operating pattern with docs, p
 4. Open the matching guide:
    - [Think path](docs/think-path.md)
    - [Build path](docs/build-path.md)
-5. Copy [templates/routing-record.json](templates/routing-record.json) and fill the fields for the task.
-6. If the task is unclear, use [templates/intake-brief.md](templates/intake-brief.md).
-7. If the task is large enough for subagents, use [templates/dependency-map.md](templates/dependency-map.md).
-8. Before trusting the result, fill [templates/review-report.md](templates/review-report.md).
+5. Choose `inline`, `standard`, or `full` before creating artifacts.
+6. For `full` work, copy [templates/routing-record.json](templates/routing-record.json). For `standard` work, use a short receipt when it adds value. Keep `inline` work artifact-free.
+7. If the task is unclear, use [templates/intake-brief.md](templates/intake-brief.md).
+8. If the task is large enough for subagents, use [templates/dependency-map.md](templates/dependency-map.md).
+9. Before trusting a result that needs review, use [templates/review-report.md](templates/review-report.md).
 
 ## First 30 Minutes
 

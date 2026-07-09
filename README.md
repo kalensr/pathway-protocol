@@ -34,10 +34,10 @@ Fast path:
 
 1. Pick a real task.
 2. Choose `Think path` or `Build path`.
-3. Fill [templates/routing-record.json](templates/routing-record.json).
-4. Use [Safe Lane](docs/safe-lane.md) only if intake, fanout, or review adds value.
-5. Compare your route against [evals/manual-scorecard.md](evals/manual-scorecard.md).
-6. Finish with [templates/review-report.md](templates/review-report.md).
+3. Choose `inline`, `standard`, or `full` based on the task's risk and handoff needs.
+4. For `full` work, fill [templates/routing-record.json](templates/routing-record.json). For `standard` work, a short receipt is enough. `inline` work needs no durable record.
+5. Use [Safe Lane](docs/safe-lane.md) only if intake, fanout, or review adds value.
+6. Compare a reusable route against [evals/manual-scorecard.md](evals/manual-scorecard.md).
 
 To run the public proof loop from a clean clone:
 

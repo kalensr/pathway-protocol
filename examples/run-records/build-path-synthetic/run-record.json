@@ -6,10 +6,10 @@
     "pathway": "build",
     "task_type": "test-fix",
     "risk": "low",
-    "orchestration_mode": "standard",
-    "artifact_policy": "short-receipt",
+    "orchestration_mode": "inline",
+    "artifact_policy": "none",
     "persona_flow": ["orchestrator", "worker", "reviewer"],
-    "safe_lane": ["review"]
+    "safe_lane": ["none"]
   },
   "validation": ["Focused test passed", "Diff review completed"],
   "review": {"dimensions": ["Correctness", "Regression"], "result": "ready"},

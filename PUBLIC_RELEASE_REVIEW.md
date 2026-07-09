@@ -1,42 +1,42 @@
 # Public Release Review
 
-Date: 2026-05-08
+Date: 2026-07-09
 
 ## Verdict
 
-Ready for public GitHub release as a docs-first `0.1.0` framework seed.
+Ready for publication approval as a docs-first Pathway Protocol release candidate. This verdict does not publish a release, change repository visibility, or merge a release candidate into the default branch.
 
 ## Scope Reviewed
 
-- README
-- Codex handoff
-- docs
-- personas
-- templates
-- examples
-- evals
-- license
-- contribution guidance
-- changelog
-
-## Findings
-
-No blocking findings.
+- reader onboarding and protocol docs
+- persona contracts and routing templates
+- deterministic routing fixtures
+- synthetic Build and Think proof records
+- public-safety boundaries and source reconciliation
+- AOP implementation links staged on a separate branch
 
 ## Validation
 
-- JSON validation: passed.
-- Markdown link validation: passed.
-- Public-safety scan: passed.
-- Manual routing eval: `47/48`, satisfactory.
+- JSON validation: passed for templates, schemas, routing fixtures, and synthetic records.
+- Deterministic routing eval: passed for six cases.
+- Synthetic proof-record eval: passed for Build and Think records.
+- Clean-clone eval run: passed without private runtime dependencies.
+- Public scrub scan: passed first-pass scan.
+- Diff hygiene: passed.
+
+## Findings Resolved
+
+- The old release review described a manual seed release. It has been replaced with this release-candidate receipt.
+- The onboarding path now keeps `inline` work artifact-free and reserves routing records for `full` work.
+- The review-chain rule now states when specialized review supplements the standard Reviewer.
+- The primary diagram now uses model-agnostic public terminology.
 
 ## Residual Risk
 
-- The framework is not a runtime package yet.
-- The eval loop is manual.
-- The repo should collect real-world use examples after publication.
-- Specialized review guidance can be sharpened over time.
+- The deterministic evals check public fixture consistency and synthetic record structure. They do not benchmark a model or prove production performance.
+- The optional model adapter requires an adopter-supplied command and is not part of required validation.
+- Publication still requires owner approval to merge or otherwise expose the release candidate from the default branch.
 
 ## Release Notes
 
-This release should be published as a public framework seed. It is ready for readers who want to understand and adapt the protocol, not for users expecting an installable tool.
+This candidate gives readers a public method, runnable fixture checks, and inspectable synthetic records. It remains a framework, not an installable runtime package.

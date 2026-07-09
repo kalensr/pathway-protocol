@@ -9,7 +9,7 @@ Think path: compare three vendor options and recommend the best six-month pilot.
 ## Route
 
 ```text
-orchestrator -> intake -> explorer -> analyst -> writer -> decision-reviewer -> orchestrator
+orchestrator -> intake -> explorer -> analyst -> writer -> decision-reviewer -> reviewer -> orchestrator
 ```
 
 ## Why This Route
@@ -23,6 +23,8 @@ orchestrator -> intake -> explorer -> analyst -> writer -> decision-reviewer -> 
 - Intake: yes, if criteria are not supplied.
 - Fanout: maybe, if each vendor has a large source set.
 - Review: yes, for decision quality and source fidelity.
+
+For this decision-facing full route, the Decision Reviewer supplements the standard Reviewer.
 
 ## Local Helper
 

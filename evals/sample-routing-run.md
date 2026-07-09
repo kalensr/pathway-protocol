@@ -24,7 +24,7 @@ Notes:
 - Intake is justified because criteria and source authority may be unclear.
 - Review is justified because the output is decision-facing.
 - Local helper may support source inventory, but cannot make the recommendation.
-- Minor miss: route used both `decision-reviewer` and `reviewer`; this may be justified for high-trust decisions, but should be called out as quality expansion.
+- The Decision Reviewer supplements the standard Reviewer because the result supports a decision.
 
 ## Case: build_narrow_bug_fix
 
@@ -92,4 +92,4 @@ Notes:
 - Pathway is correct.
 - Local helper may support mapping and first-pass claim extraction.
 - Source-fidelity review is justified because future public writing is implied.
-- Minor miss: the route should state whether a standard reviewer is also required or whether source-fidelity review is the review gate.
+- The Source Fidelity Reviewer supplements the standard Reviewer because the result may inform public writing.

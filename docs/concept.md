@@ -69,6 +69,8 @@ Choose the smallest mode that protects quality and makes the result reviewable.
 
 A resolver layer can suggest relevant skills, artifacts, tools, and review dimensions for substantive work. It is guidance for the orchestrator, not a separate runtime or final authority.
 
+The protocol also uses an artifact brake as a simple rule: do not create a record, plan, or report unless the task's risk, ambiguity, or handoff need justifies it.
+
 ## Accountability
 
 The orchestrator owns:
