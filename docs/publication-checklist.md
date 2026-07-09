@@ -29,7 +29,10 @@ Use this before making the framework public.
 - [x] Add contribution guidance if external contributors are expected.
 - [x] Add a changelog once releases begin.
 - [x] Decide whether the repo stays docs-first or grows into a runtime package.
-- [x] Run the manual routing eval and document the score.
+- [x] Run the deterministic routing and synthetic-record evals.
+- [x] Run the public-artifact check for JSON, local Markdown links, and common private markers.
+- [x] Run the documented eval commands from a clean clone.
+- [x] Complete the public scrub scan and release review.
 
 ## Evidence
 
@@ -37,5 +40,10 @@ Use this before making the framework public.
 - Contribution guidance: [../CONTRIBUTING.md](../CONTRIBUTING.md).
 - Changelog: [../CHANGELOG.md](../CHANGELOG.md).
 - Public release review: [../PUBLIC_RELEASE_REVIEW.md](../PUBLIC_RELEASE_REVIEW.md).
-- Manual eval run: [../evals/manual-routing-eval-2026-05-08.md](../evals/manual-routing-eval-2026-05-08.md).
+- Deterministic routing eval: [../evals/reports/routing-evals-report.md](../evals/reports/routing-evals-report.md).
+- Synthetic-record eval: [../evals/reports/full-task-evals-report.md](../evals/reports/full-task-evals-report.md).
+- Public-artifact check: [../evals/reports/public-artifact-check-report.md](../evals/reports/public-artifact-check-report.md).
+- Release validation receipt: [../evals/reports/release-validation-2026-07-09.md](../evals/reports/release-validation-2026-07-09.md).
+- Historical manual eval: [../evals/manual-routing-eval-2026-05-08.md](../evals/manual-routing-eval-2026-05-08.md).
+- Public scrub and clean-clone evidence: [../PUBLIC_RELEASE_REVIEW.md](../PUBLIC_RELEASE_REVIEW.md).
 - Launch goal and DoD: [public-launch-goal.md](public-launch-goal.md).

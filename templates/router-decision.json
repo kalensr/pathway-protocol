@@ -1,0 +1,11 @@
+{
+  "schema_version": "0.1",
+  "task_summary": "",
+  "pathway": "think|build",
+  "orchestration_mode": "inline|standard|full",
+  "artifact_policy": "none|short-receipt|durable-artifacts",
+  "reason": "",
+  "signals": [],
+  "review_required": false,
+  "receipt_scope": "none|short|durable"
+}

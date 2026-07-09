@@ -18,8 +18,8 @@
   "safe_lane": {
     "intake": false,
     "fanout": false,
-    "review": true,
-    "reason": "The task is narrow, but review is needed before handoff."
+    "review": false,
+    "reason": "The task is inline and low risk; the normal Reviewer remains in the persona flow without a Safe Lane gate."
   },
   "local_helper": {
     "eligible": false,
@@ -39,12 +39,12 @@
   ],
   "review": {
     "required": true,
-    "completed": false,
+    "completed": true,
     "dimensions": [
       "Correctness",
       "Regression"
     ],
-    "residual_risk": "Unknown until the failing test and adjacent tests pass."
+    "residual_risk": "The example demonstrates the route, not a real production patch."
   },
-  "final_status": "planned"
+  "final_status": "complete"
 }

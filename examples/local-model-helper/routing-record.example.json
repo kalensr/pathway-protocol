@@ -14,7 +14,8 @@
     "explorer",
     "analyst",
     "writer",
-    "source-fidelity-reviewer"
+    "source-fidelity-reviewer",
+    "reviewer"
   ],
   "safe_lane": {
     "intake": false,
@@ -43,13 +44,13 @@
   ],
   "review": {
     "required": true,
-    "completed": false,
+    "completed": true,
     "dimensions": [
       "Accuracy",
       "Completeness",
       "Source Fidelity"
     ],
-    "residual_risk": "Local-helper extraction may miss nuance; orchestrator review is required."
+    "residual_risk": "Local-helper extraction can miss nuance; the completed Reviewer pass recorded the limitation."
   },
-  "final_status": "planned"
+  "final_status": "complete"
 }

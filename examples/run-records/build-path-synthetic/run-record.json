@@ -1,0 +1,18 @@
+{
+  "record_type": "synthetic_pathway_run",
+  "synthetic": true,
+  "prompt": "Build path: add a parser test for a blank input and keep the change narrow.",
+  "route": {
+    "pathway": "build",
+    "task_type": "test-fix",
+    "risk": "low",
+    "orchestration_mode": "inline",
+    "artifact_policy": "none",
+    "persona_flow": ["orchestrator", "worker", "reviewer"],
+    "safe_lane": ["none"]
+  },
+  "validation": ["Focused test passed", "Diff review completed"],
+  "review": {"dimensions": ["Correctness", "Regression"], "result": "ready"},
+  "final_status": "complete",
+  "does_not_prove": ["A real codebase was changed", "The protocol guarantees defect-free implementation"]
+}

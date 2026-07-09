@@ -4,7 +4,9 @@ A lightweight protocol for routing AI work across agents, models, reasoning leve
 
 Created by [Kalen Howells](https://www.kalenhowellsr.com).
 
-Pathway Protocol starts from a practical problem: agentic work turns one request into many kinds of work. Some subtasks need a frontier model with high reasoning. Some need a careful reviewer. Some need only a bounded source map, a first-pass outline, or a cheap local helper model. Treating every subtask as if it needs the same model and same reasoning level is expensive and hard to scale.
+Pathway Protocol is the public implementation companion to the [Pathway Routing pattern](https://kalensr.github.io/agentic-operating-patterns/patterns/pathway-routing/) in [Agentic Operating Patterns](https://kalensr.github.io/agentic-operating-patterns/implementations/).
+
+Pathway Protocol starts from a practical problem: agentic work turns one request into many kinds of work. Some subtasks need deep reasoning. Some need a careful reviewer. Some need only a bounded source map, a first-pass outline, or an optional helper. Treating every subtask as if it needs the same level of effort is expensive and hard to scale.
 
 The protocol gives solo builders and small teams a repeatable way to decide:
 
@@ -32,10 +34,20 @@ Fast path:
 
 1. Pick a real task.
 2. Choose `Think path` or `Build path`.
-3. Fill [templates/routing-record.json](templates/routing-record.json).
-4. Use [Safe Lane](docs/safe-lane.md) only if intake, fanout, or review adds value.
-5. Compare your route against [evals/manual-scorecard.md](evals/manual-scorecard.md).
-6. Finish with [templates/review-report.md](templates/review-report.md).
+3. Choose `inline`, `standard`, or `full` based on the task's risk and handoff needs.
+4. For `full` work, fill [templates/routing-record.json](templates/routing-record.json). For `standard` work, a short receipt is enough. `inline` work needs no durable record.
+5. Use [Safe Lane](docs/safe-lane.md) only if intake, fanout, or review adds value.
+6. Compare a reusable route against [evals/manual-scorecard.md](evals/manual-scorecard.md).
+
+To run the public proof loop from a clean clone:
+
+```bash
+python3 evals/run-routing-evals.py
+python3 evals/run-full-task-evals.py
+python3 evals/check-public-artifacts.py
+```
+
+These deterministic checks validate public fixtures and synthetic records. They do not benchmark a model or prove production performance.
 
 ## Core Ideas
 
@@ -65,7 +77,7 @@ Use [templates/routing-record.json](templates/routing-record.json) to capture th
 - `personas/`: role contracts for the orchestrator and subagents.
 - `templates/`: reusable markdown and JSON artifacts.
 - `examples/`: worked examples for Think path, Build path, and local-model helper use.
-- `evals/`: starter routing evals and expected decisions.
+- `evals/`: runnable deterministic routing and proof-record evals.
 - `CODEX_HANDOFF.md`: five-minute onboarding path for new users and Codex sessions.
 
 ## Start Here
@@ -75,7 +87,7 @@ Use [templates/routing-record.json](templates/routing-record.json) to capture th
 3. Choose [Think Path](docs/think-path.md) or [Build Path](docs/build-path.md).
 4. Use [Safe Lane](docs/safe-lane.md) when the work needs intake, fanout, or review.
 5. Use [Local Model Helper Lane](docs/local-model-helper-lane.md) when a local model can safely support bounded first-pass work.
-6. Capture decisions with [routing-record.json](templates/routing-record.json).
+6. Capture full-work decisions with [routing-record.json](templates/routing-record.json).
 
 ## Diagrams
 
@@ -84,6 +96,6 @@ Use [templates/routing-record.json](templates/routing-record.json) to capture th
 
 ## Status
 
-This is an early public framework seed. It is designed to be readable, inspectable, and adaptable before it becomes a runtime or package.
+This is a docs-first public framework. It proves that a reader can inspect the routing method, run the included fixture checks, and trace two synthetic proof records. It does not provide an installable runtime package, publish private run material, or prove production outcomes.
 
 Release: `0.1.0`

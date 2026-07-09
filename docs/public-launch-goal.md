@@ -18,6 +18,7 @@ The repo is ready to publish when:
 - Templates are available for routing, intake, dependency maps, research plans, coding plans, and reviews.
 - Completed examples exist for at least one Think path run, one Build path run, and one local-helper run.
 - A manual routing eval is run and documented.
+- Deterministic routing, synthetic-record, and public-artifact checks pass.
 - License is selected and added.
 - Contribution guidance is added.
 - Changelog is added.

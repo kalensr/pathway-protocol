@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Pathway routing case",
+  "type": "object",
+  "required": ["id", "prompt", "expected"],
+  "properties": {
+    "id": {"type": "string"},
+    "prompt": {"type": "string"},
+    "expected": {
+      "type": "object",
+      "required": ["pathway", "orchestration_mode", "personas", "safe_lane", "local_helper_eligible_roles", "review_dimensions"],
+      "properties": {
+        "pathway": {"enum": ["think", "build"]},
+        "orchestration_mode": {"enum": ["inline", "standard", "full"]},
+        "personas": {"type": "array", "items": {"type": "string"}},
+        "safe_lane": {"type": "array", "items": {"type": "string"}},
+        "local_helper_eligible_roles": {"type": "array", "items": {"enum": ["explorer", "analyst", "writer"]}},
+        "review_dimensions": {"type": "array", "items": {"type": "string"}}
+      }
+    }
+  }
+}

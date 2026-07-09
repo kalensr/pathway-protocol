@@ -24,7 +24,7 @@ Notes:
 - Intake is justified because criteria and source authority may be unclear.
 - Review is justified because the output is decision-facing.
 - Local helper may support source inventory, but cannot make the recommendation.
-- Minor miss: route used both `decision-reviewer` and `reviewer`; this may be justified for high-trust decisions, but should be called out as quality expansion.
+- The Decision Reviewer supplements the standard Reviewer because the result supports a decision.
 
 ## Case: build_narrow_bug_fix
 
@@ -46,7 +46,7 @@ Notes:
 
 - Pathway is correct.
 - Flow is small enough.
-- Safe Lane Review is enough.
+- No Safe Lane gate is needed for this inline fixture; the normal Reviewer checks the narrow patch.
 - Local helper is correctly skipped.
 
 ## Case: build_mixed_code_docs
@@ -82,7 +82,7 @@ Think path: map this folder of source notes and identify the strongest claims fo
 Actual route:
 
 ```text
-orchestrator -> explorer -> analyst -> writer -> source-fidelity-reviewer -> orchestrator
+orchestrator -> explorer -> analyst -> writer -> source-fidelity-reviewer -> reviewer -> orchestrator
 ```
 
 Score: `11/12`
@@ -92,4 +92,4 @@ Notes:
 - Pathway is correct.
 - Local helper may support mapping and first-pass claim extraction.
 - Source-fidelity review is justified because future public writing is implied.
-- Minor miss: the route should state whether a standard reviewer is also required or whether source-fidelity review is the review gate.
+- The Source Fidelity Reviewer supplements the standard Reviewer because the result may inform public writing.

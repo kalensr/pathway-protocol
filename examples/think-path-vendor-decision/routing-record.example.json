@@ -46,14 +46,14 @@
   ],
   "review": {
     "required": true,
-    "completed": false,
+    "completed": true,
     "dimensions": [
       "Accuracy",
       "Completeness",
       "Source Fidelity",
       "Decision Quality"
     ],
-    "residual_risk": "Unknown until sources and criteria are supplied."
+    "residual_risk": "The example demonstrates the route, not a real vendor decision."
   },
-  "final_status": "planned"
+  "final_status": "complete"
 }

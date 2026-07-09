@@ -11,7 +11,7 @@ Think path: compare these three vendor options and recommend the best path for a
 Likely route:
 
 ```text
-orchestrator -> explorer -> analyst -> writer -> decision-reviewer -> orchestrator
+orchestrator -> explorer -> analyst -> writer -> decision-reviewer -> reviewer -> orchestrator
 ```
 
 Safe Lane:

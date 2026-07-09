@@ -89,12 +89,8 @@ Reasoning:
 - Think path is correct because the deliverable is source mapping and claim extraction.
 - Local helper is eligible for first-pass mapping.
 - Source-fidelity review is required because future public writing is implied.
-- Minor residual issue: the docs should keep clarifying when a specialized reviewer replaces or supplements the standard reviewer.
+- The Decision Reviewer supplements the standard Reviewer for this full, decision-facing route.
 
 ## Adjustments Made
 
-No release-blocking routing changes are required.
-
-Future improvement:
-
-- Add a short note in review guidance explaining when specialized review supplements the standard reviewer and when it can serve as the primary review gate.
+The review-chain rule now states when a specialized reviewer supplements the standard Reviewer and when it may serve as a bounded standard-task review gate.

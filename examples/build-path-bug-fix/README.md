@@ -22,7 +22,7 @@ orchestrator -> worker -> reviewer -> orchestrator
 
 - Intake: no, unless the failing behavior is unclear.
 - Fanout: no.
-- Review: yes.
+- Review: no Safe Lane gate. The normal Reviewer still checks the narrow patch before handoff.
 
 ## Local Helper
 

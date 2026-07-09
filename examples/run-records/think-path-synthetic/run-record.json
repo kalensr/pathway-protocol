@@ -1,0 +1,18 @@
+{
+  "record_type": "synthetic_pathway_run",
+  "synthetic": true,
+  "prompt": "Think path: compare two documented options and recommend a reversible next step.",
+  "route": {
+    "pathway": "think",
+    "task_type": "decision-brief",
+    "risk": "medium",
+    "orchestration_mode": "full",
+    "artifact_policy": "durable-artifacts",
+    "persona_flow": ["orchestrator", "explorer", "analyst", "decision-reviewer", "writer", "reviewer"],
+    "safe_lane": ["intake", "review"]
+  },
+  "validation": ["Sources compared", "Recommendation checked against stated criteria"],
+  "review": {"dimensions": ["Accuracy", "Source Fidelity", "Decision Quality"], "result": "ready_with_notes"},
+  "final_status": "complete",
+  "does_not_prove": ["The comparison used real sources", "The recommendation is suitable for every organization"]
+}
